@@ -13,6 +13,8 @@ Welcome to the Tai-e wiki!
 
 ## 准备
 需要下载 benchmark。运行 `git submodule update --init --recursive`，好，失败了。
+原来是因为我的仓库里面没有 java-benchmark，所以我默默地 fork 了 java-benchmark，再次重新运行上述命令。（指南里面说需要一点时间才能下载完毕，看着 IDEA 终端，没有跳出新的内容，也不知道下载得顺不顺利，突然有点 emo。我怎么阅读代码的准备工作都要这么久。我真是又菜又懒，又懒又菜。还有好多事情没有做，感觉自己一直在浪费时间。哎！悲伤啊！先去吃个饭吧。也不知道晚餐该吃什么。）
+
 
 
 
