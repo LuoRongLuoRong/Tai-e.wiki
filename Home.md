@@ -12,8 +12,14 @@ Welcome to the Tai-e wiki!
 - Gradle 使用有向无环图确定运行任务的顺序，是一个完全自动化的构建自动化系统。适合大型项目。
 
 ## 准备
+
 需要下载 benchmark。运行 `git submodule update --init --recursive`，好，失败了。
-原来是因为我的仓库里面没有 java-benchmark，所以我默默地 fork 了 java-benchmark，再次重新运行上述命令。（指南里面说需要一点时间才能下载完毕，看着 IDEA 终端，没有跳出新的内容，也不知道下载得顺不顺利，突然有点 emo。我怎么阅读代码的准备工作都要这么久。我真是又菜又懒，又懒又菜。还有好多事情没有做，感觉自己一直在浪费时间。哎！悲伤啊！先去吃个饭吧。也不知道晚餐该吃什么。）
+
+原来是因为我的仓库里面没有 java-benchmark，所以我默默地 fork 了 java-benchmark，再次重新运行上述命令。大约花费了一刻钟下载完毕。
+
+根据 [A Usage Example of Command-Line Options](https://github.com/pascal-lab/Tai-e/wiki/How-to-Run-Tai%E2%80%90e%3F-(command%E2%80%90line-options)#a-usage-example-of-command-line-options)，我来试一试。
+
+- 首先打包两个 jar 包。
 
 
 
